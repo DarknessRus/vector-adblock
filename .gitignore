@@ -1,0 +1,4 @@
+.gradle/
+build/
+*.p12
+*.keystore
