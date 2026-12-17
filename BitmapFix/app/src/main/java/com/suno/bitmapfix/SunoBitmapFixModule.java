@@ -30,7 +30,7 @@ public final class SunoBitmapFixModule extends XposedModule {
                         return chain.proceed(new Object[]{chain.getArg(0), safeCopy});
                     });
         } catch (Throwable error) {
-            log("BitmapFix: unable to hook MediaMetadata.Builder.putBitmap: " + error);
+            log(6, "BitmapFix", "Unable to hook MediaMetadata.Builder.putBitmap", error);
         }
     }
 }
