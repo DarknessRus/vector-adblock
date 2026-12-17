@@ -19,11 +19,6 @@ public final class SunoBitmapFixModule extends XposedModule {
     private static final String TAG = "BitmapFix";
 
     @Override
-    public void onModuleLoaded() {
-        log(4, TAG, "Bitmap safety module loaded; waiting for selected app processes");
-    }
-
-    @Override
     public void onPackageReady(XposedModuleInterface.PackageReadyParam param) {
         final String packageName = param.getPackageName();
         if ("com.suno.bitmapfix".equals(packageName)) {
